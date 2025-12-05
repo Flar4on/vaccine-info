@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm start)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill /F /PID 15092)",
+      "Bash(powershell -Command \"Stop-Process -Id 15092 -Force\")",
+      "Bash(powershell -Command \"Stop-Process -Id 19668 -Force\")",
+      "WebSearch",
+      "WebFetch(domain:polyclinicspravka.ru)",
+      "WebFetch(domain:gogov.ru)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
